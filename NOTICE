@@ -1,0 +1,8 @@
+SPX TTS Mini
+Copyright 2026 SurdAI
+
+SPX TTS Mini draws on Tiny Voca (https://github.com/n4ze3m/tiny-voca).
+The W8A8 runtime and calibration code draw on tiny-voca-esp32s3 (see w8a8/src/UPSTREAM.md).
+Both upstream projects use the Apache License 2.0 included in w8a8/src/LICENSE.
+
+For SPX TTS Frontend Lite credits and licenses, see spx_tts_frontend/NOTICE.md.

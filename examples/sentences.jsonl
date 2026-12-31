@@ -1,0 +1,40 @@
+{"group": "Everyday", "title": "楼下的烤红薯", "text": "我到楼下了，刚好碰上卖烤红薯的。你想吃吗？我挑个大一点的，咱俩分着吃。", "out": "samples/sweet-potatoes.wav", "title_en": "Roasted sweet potatoes"}
+{"group": "Everyday", "title": "出站往右看", "text": "你出站以后往右看，我穿了件蓝外套，就站在花店门口。看见我了吗？", "out": "samples/station.wav", "title_en": "Outside the station"}
+{"group": "Everyday", "title": "锅里留了粥", "text": "锅里给你留了点粥，咸菜在冰箱第二层。吃完把碗放水池里就行。", "out": "samples/porridge.wav", "title_en": "Porridge for later"}
+{"group": "Everyday", "title": "绕路回家", "text": "今天咱们走河边那条路吧。是远了一点，可那边的桂花开了，特别香。", "out": "samples/long-way-home.wav", "title_en": "The scenic route home"}
+{"group": "Everyday", "title": "等雨小一点", "text": "雨还挺大的，你先在门口等一会儿。我带了两把伞，马上就到。", "out": "samples/umbrella.wav", "title_en": "Waiting out the rain"}
+{"group": "Everyday", "title": "试一双鞋", "text": "这双鞋还有大半码的吗？我走了几步，觉得右脚的小拇指有点挤。", "out": "samples/shoes.wav", "title_en": "A half size up"}
+{"group": "Everyday", "title": "一条语音", "text": "刚才在地铁上，没听清你最后说的那句。周六是去你家吃饭，还是在外面吃？", "out": "samples/voice-note.wav", "title_en": "A voice note"}
+{"group": "Everyday", "title": "收到明信片", "text": "你寄的明信片到了！我一眼就认出了那座桥，咱们上回在桥底下躲过雨。", "out": "samples/postcard.wav", "title_en": "Your postcard arrived"}
+{"group": "Long reads", "title": "巷口的馄饨店", "text": "加完班回到家附近，巷口那家馄饨店已经在收摊了。我刚想转身，老板娘从玻璃门里探出头来，问我，还是小碗，多放点香菜？我点点头。她把刚摞好的凳子搬了一张下来，又往锅里添了点水。", "out": "samples/late-supper.wav", "title_en": "Wontons after work"}
+{"group": "Long reads", "title": "坐到终点站", "text": "小时候，每次跟外公坐公交车，我都抢着坐最后一排。车子一过桥，后排就会轻轻地颠一下。有一回我在车上睡着了，醒来发现早就过了站。外公笑着说，没事，咱们还没看过这趟车的终点站呢。", "out": "samples/bus.wav", "title_en": "All the way to the last stop"}
+{"group": "Long reads", "title": "听得见的地图", "text": "如果现在把眼睛闭上，你还能认出自己住的那条街吗？早上六点，早点铺的卷帘门哗啦一声拉了起来。再过一会儿，修车师傅把刚充好气的轮胎往地上一拍。听到这两声，我就知道，该起床了。", "out": "samples/sound-map.wav", "title_en": "A map made of sounds"}
+{"group": "Long reads", "title": "周末去野餐", "text": "明天去野餐，我把吃的带上，你负责找块平坦的草地。上次那地方看着挺好，结果野餐垫刚铺开，一盒小番茄就顺着坡滚了下去。想起咱们几个拎着袋子追番茄的样子，我现在还想笑。", "out": "samples/picnic.wav", "title_en": "A picnic on a slope"}
+{"group": "Long reads", "title": "合照里的人", "text": "整理旧照片时，我发现每年过生日，桌上的蛋糕都不一样，坐在我身边的人也在变，只有爸爸很少出现在照片里。直到去年，他把相机架好，按下快门，一路小跑着挤到我身边，我才想起问他，咱们以前怎么没这么拍过？", "out": "samples/family-photo.wav", "title_en": "Behind the camera"}
+{"group": "Long reads", "title": "第一次见到海", "text": "火车钻进隧道，车窗一下子变成了镜子。弟弟正对着玻璃做鬼脸，忽然，整节车厢都亮了起来。海就在窗外，近得好像伸手就能碰到。他把脸贴在玻璃上，看了好一会儿，才小声问我，海的那边也是海吗？", "out": "samples/sea.wav", "title_en": "A first glimpse of the sea"}
+{"group": "Long reads", "title": "书店里的车票", "text": "我在旧书店挑了一本旅行笔记，翻到中间，发现里面夹着一张去大理的火车票。车票背面有一行铅笔字，写着下车以后先去吃碗米线。我买下了那本书，出门就去街对面点了一碗米线。", "out": "samples/bookshop.wav", "title_en": "A train ticket in a book"}
+{"group": "Long reads", "title": "阳台上的菜园", "text": "搬来这儿的时候，我妈给了我一小包种子，说只要记得浇水，一个月以后就能吃上自己种的菜了。我每天早上起来都要去阳台看一眼。今天好不容易凑够了一小碗，洗干净往锅里一放，只剩下两筷子。", "out": "samples/vegetables.wav", "title_en": "A balcony garden"}
+{"group": "Long reads", "title": "夜班电台", "text": "晚上好，欢迎回来。刚才有位听众留言，说他今天终于搬进了新家。屋里还堆着十几个没拆开的纸箱，唯一摆好的东西，是窗边的一把椅子。接下来这首歌，就送给此刻坐在那把椅子上，看着对面一盏盏灯亮起来的他。", "out": "samples/radio.wav", "title_en": "Late-night radio"}
+{"group": "Long reads", "title": "雨后的山路", "text": "昨天夜里下过一场雨，山路两边的竹子都弯下了腰。走在前面的人每拨开一根竹枝，跟在后面的人就得淋一阵雨。走到半山腰，大家干脆把伞撑了起来。远远望去，晴空底下，一排花伞正慢慢往山上走。", "out": "samples/rain-walk.wav", "title_en": "A walk after the rain"}
+{"group": "Long reads", "title": "最后一次排练", "text": "演出前的最后一次排练，老师让我们把谱子合上，试着从头唱一遍。唱到第二段的时候，大家不约而同地停了下来。台下那个每天来接孙女回家的爷爷，倒是把下一句清清楚楚地唱了出来。", "out": "samples/last-rehearsal.wav", "title_en": "The final rehearsal"}
+{"group": "Long reads", "title": "给猫留个位置", "text": "看房子那天，我量了客厅的宽度，记下了插座的位置，还特意看了看下午的阳光能照到哪儿。朋友问我，是不是打算在窗边放一张书桌。我说，那地方早就有人选好了。你看，我家的猫已经在那儿睡着了。", "out": "samples/window.wav", "title_en": "A place by the window"}
+{"group": "Children", "title": "月亮跟着谁", "text": "妈妈，月亮一路都跟着咱们。要是我往左走，你往右走，它会跟着谁呀？", "out": "samples/moon.wav", "title_en": "Who will the moon follow?"}
+{"group": "Children", "title": "口袋里的海", "text": "我给你带了一点海回来。真的！你把这个贝壳贴在耳朵上，听见了吗？", "out": "samples/pocket.wav", "title_en": "A pocketful of ocean"}
+{"group": "Children", "title": "风筝飞起来了", "text": "爸爸，快看！我都没跑了，风筝还在往上飞。线再放长一点，它能碰到云吗？", "out": "samples/kite.wav", "title_en": "Flying a kite"}
+{"group": "Children", "title": "小熊的晚安", "text": "小熊已经跟枕头说了晚安，跟被子说了晚安，还跟床底下的拖鞋说了晚安。刚要闭上眼睛，它忽然坐了起来。糟了，今天还没跟自己的小尾巴说晚安呢！", "out": "samples/bear.wav", "title_en": "Little Bear says goodnight"}
+{"group": "Children", "title": "水坑里的天空", "text": "雨停了，小鸭子站在水坑边，迟迟不肯往前走。小兔子问，你不是会游泳吗？小鸭子指着水里的白云说，我得先看看，这片天到底有多深。", "out": "samples/puddle.wav", "title_en": "A sky in a puddle"}
+{"group": "Children", "title": "生日的秘密", "text": "奶奶，你今天回家能不能先敲三下门呀？我们给你准备了一个惊喜。我只能告诉你，上面有草莓，别的可不能再说啦！", "out": "samples/birthday.wav", "title_en": "A birthday secret"}
+{"group": "Announcements", "title": "图书馆闭馆", "text": "各位读者，图书馆将在十五分钟后闭馆。需要借书的读者，请到一楼服务台办理手续。离开前，请带好随身物品。", "out": "samples/library.wav", "title_en": "Library closing time"}
+{"group": "Announcements", "title": "下一站", "text": "下一站，市民广场。前往美术馆的乘客，请从二号出口出站。下车时，请留意列车与站台之间的空隙。", "out": "samples/next-stop.wav", "title_en": "The next stop"}
+{"group": "Announcements", "title": "泳道调整", "text": "各位泳客，今天下午两点到四点，三号和四号泳道将用于少儿游泳课。其余泳道照常开放，感谢大家的配合。", "out": "samples/pool.wav", "title_en": "Swimming lane changes"}
+{"group": "Announcements", "title": "老街导览", "text": "走到石桥中央，请停下来，朝上游看。河岸边那排青砖小楼，过去是存放茶叶的仓库。如今，最靠近桥头的那一间已经改成了茶馆。", "out": "samples/walk.wav", "title_en": "A walk through the old town"}
+{"group": "Announcements", "title": "包裹送达", "text": "您的包裹已送到小区南门的快递站。今天营业到晚上九点，取件时请出示取件码。", "out": "samples/parcel.wav", "title_en": "Parcel delivery"}
+{"group": "Announcements", "title": "观星活动", "text": "今晚，我们一起到学校操场看星星。请同学们七点半在东门集合，跟随老师入场。到时候，大家还可以用望远镜看月亮。", "out": "samples/stargazing.wav", "title_en": "Stargazing"}
+{"group": "Mixed", "title": "咖啡少放糖", "text": "Alex，我在楼下买咖啡。你还喝上次那种燕麦拿铁吗？我记得你喜欢少放点糖。", "out": "samples/coffee.wav", "title_en": "A coffee for Alex"}
+{"group": "Mixed", "title": "到家报平安", "text": "我刚下飞机就收到一条消息。Mia 问我，Did you sleep well? 我说，刚睡着，飞机就落地了。", "out": "samples/check-in.wav", "title_en": "A message after landing"}
+{"group": "Mixed", "title": "会议前的准备", "text": "今天下午的 design review 改到三楼了。你到了以后先帮我试一下投影，我去接一下 Emma。", "out": "samples/slides.wav", "title_en": "Before the design review"}
+{"group": "Mixed", "title": "合影倒数", "text": "大家往中间靠一点，后排的朋友也能看到镜头吗？好，看这里。Ready? Three, two, one!", "out": "samples/photo.wav", "title_en": "A group photo"}
+{"group": "English", "title": "The bakery", "text": "If you get to the bakery before I do, could you save me a seat by the window? I'll be there in about ten minutes.", "out": "samples/bakery.wav", "title_en": "The bakery", "title_zh": "面包店的窗边"}
+{"group": "English", "title": "A missing sock", "text": "I spent half the morning looking for my other sock. Then the dog walked in, looking very pleased with himself.", "out": "samples/socks.wav", "title_en": "A missing sock", "title_zh": "不见的袜子"}
+{"group": "English", "title": "The last ferry", "text": "We missed the last ferry by about a minute. So we bought two cups of tea, sat down on the pier, and watched the lights come on across the bay.", "out": "samples/ferry.wav", "title_en": "The last ferry", "title_zh": "末班渡轮"}
+{"group": "English", "title": "Spare keys", "text": "Remember that little blue bowl we bought on holiday? I finally found a use for it. I keep my spare keys in it now, right by the front door.", "out": "samples/keys.wav", "title_en": "Spare keys", "title_zh": "备用钥匙"}

@@ -1,0 +1,15 @@
+build/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.bin
+*.npz
+*.zip
+*.wav
+.venv/
+.cache/
+.env
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock

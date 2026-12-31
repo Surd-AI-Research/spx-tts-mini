@@ -1,0 +1,30 @@
+{
+  "E06": {
+    "zh": 0.94,
+    "en": 0.81,
+    "sha256": "22a7ff8d6260c69593ecbb75579fecbed39c05effb024de7d04406cb2f8c6294",
+    "w8a8_sha256": "409442b7532be228c842cdedd10d7bff8dbd7e777b26c14b5660f67b0563fb50",
+    "int8_sha256": "ea5670696cbe086a342a28c8d77ba4f68ffd8d8e5392d91aee7aae3324c83328"
+  },
+  "E01": {
+    "zh": 0.94,
+    "en": 0.88,
+    "sha256": "db47ac7ef5021e10e0c6fe0ad04c8ff4b35576bc4ebffc7b73db22b3c423af82",
+    "w8a8_sha256": "583f240d0796c396489650681059be9bea52836a2562585b37aee7d2cdc932f5",
+    "int8_sha256": "83beb167fc09f1f1d78b95b2b11f8ac78c07f89270f6dd4300319bd6620d4205"
+  },
+  "TW02": {
+    "zh": 0.94,
+    "en": 0.94,
+    "sha256": "08af1505f90d5b6de3ced0420d51cda0474cd66632c4f12c17a9518747b40d6a",
+    "w8a8_sha256": "482ebc9963b40ca810d446c3fca2915814719f7b2fe87d4d0665cf2756fcd208",
+    "int8_sha256": "cab338b4de39f7417463c1775f3e82f1996090f57091c33998c5db7c5fecdd2b"
+  },
+  "K01": {
+    "zh": 0.94,
+    "en": 0.94,
+    "sha256": "886b3de0b4488f7d95d1981cb7b4f01fc0263cb579abbf43401a8fbf2faa7d59",
+    "w8a8_sha256": "b3090d98dcab33bdab99be878076778147c05ffc5b3a3307a513e0a85ef583df",
+    "int8_sha256": "8143c3d53a11c2528daa30687d737923e5f2509b51d7d505019cac226d235a93"
+  }
+}

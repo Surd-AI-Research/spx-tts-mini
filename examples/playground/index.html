@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8fd">
+  <title>SPX TTS Mini · SurdAI Playground</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./locale.js" defer></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" id="home" target="_blank" rel="noopener"><img src="./mark.svg" alt="" width="32" height="32">Surd AI</a>
+      <span class="navtitle" data-t="playground"></span>
+      <span class="spacer"></span>
+      <a class="external" href="https://github.com/Surd-AI-Research/spx-tts-mini" target="_blank" rel="noopener" aria-label="GitHub"><i data-icon="github"></i><span>GitHub</span></a>
+      <a class="external" href="https://huggingface.co/SurdAI/spx-tts-mini" target="_blank" rel="noopener" aria-label="Hugging Face"><span class="hug" aria-hidden="true">🤗</span><span>Hugging Face</span></a>
+      <div id="language" class="segments" role="group" aria-label="Language">
+        <button data-lang="en" lang="en">EN</button><button data-lang="zh" lang="zh-CN">中文</button>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <h1>SPX TTS Mini</h1>
+        <p><span data-t="langs"></span><b></b><span data-t="params"></span><b></b>24 kHz</p>
+      </div>
+      <svg class="ribbon" viewBox="0 0 520 120" aria-hidden="true" preserveAspectRatio="none">
+        <defs><linearGradient id="ink"><stop stop-color="#97bbff" stop-opacity=".06"/><stop offset=".27" stop-color="#657dff"/><stop offset=".52" stop-color="#105bff"/><stop offset=".84" stop-color="#14b7f3"/><stop offset="1" stop-color="#6cb4ff" stop-opacity=".08"/></linearGradient></defs>
+        <g stroke="url(#ink)" fill="none" stroke-width="1.12" stroke-opacity=".65"></g>
+      </svg>
+    </div>
+    <div class="studio">
+      <aside class="panel sidebar">
+        <div class="line"><h2 data-t="voice"></h2><span class="status" id="status" role="status"></span></div>
+        <div id="voices" role="group"></div>
+        <div class="precision-box">
+          <div class="line"><h3 data-t="precision"></h3><span id="size"></span></div>
+          <div id="modes" role="group" class="segments">
+            <button data-mode="w8a8">W8A8</button><button data-mode="int8">INT8</button><button data-mode="fp32">FP32</button>
+          </div>
+        </div>
+      </aside>
+      <section class="panel editor">
+        <div class="line">
+          <h2 data-t="text"></h2>
+          <div class="examples">
+            <button class="small" id="choose" aria-haspopup="dialog"><i data-icon="book"></i><span data-t="examples"></span><i data-icon="chevron"></i></button>
+            <button class="square" id="shuffle" data-label="shuffle"><i data-icon="shuffle"></i></button>
+          </div>
+        </div>
+        <div class="paper">
+          <textarea id="text" rows="4" maxlength="240" spellcheck="false" aria-describedby="count"></textarea>
+          <div class="line paper-actions">
+            <button class="plain" id="erase"><i data-icon="trash"></i><span data-t="clear"></span></button>
+            <span id="count">0 / 240</span>
+          </div>
+        </div>
+        <div class="line tune-head"><h3 data-t="controls"></h3><button class="plain" id="reset"><i data-icon="reset"></i><span data-t="reset"></span></button></div>
+        <div id="tuning">
+          <label><span><span data-t="speed"></span><output for="tempo"></output></span><input id="tempo" type="range" min="75" max="130" step="5" value="100"></label>
+          <label><span><span data-t="pitch"></span><output for="pitch"></output></span><input id="pitch" type="range" min="-5" max="5" step="1" value="0"></label>
+          <label><span><span data-t="intonation"></span><output for="intonation"></output></span><input id="intonation" type="range" min="60" max="150" step="5" value="100"></label>
+        </div>
+        <button id="speak" disabled><i data-icon="speak"></i><span data-t="generate"></span><kbd>Ctrl ↵</kbd></button>
+        <div role="alert" id="error" hidden></div>
+      </section>
+    </div>
+    <section class="panel player">
+      <div class="line">
+        <div class="track"><h2 id="track" data-t="output"></h2><span id="metrics"></span></div>
+        <div class="actions">
+          <button class="plain" id="history"><i data-icon="history"></i><span data-t="history"></span><small hidden></small></button>
+          <button class="small" id="download" disabled><i data-icon="download"></i><span data-t="download"></span></button>
+        </div>
+      </div>
+      <div class="transport">
+        <button class="circle" id="play" data-label="play" disabled><i data-icon="play"></i></button>
+        <span id="clock">0:00</span>
+        <div class="timeline">
+          <canvas id="wave" aria-hidden="true"></canvas>
+          <input type="range" id="seek" data-label="seek" min="0" max="1000" value="0" disabled>
+        </div>
+        <span id="duration">0:00</span>
+        <div class="volume"><button class="plain" id="mute" data-label="mute"><i data-icon="volume"></i></button><input id="volume" type="range" min="0" max="100" value="100" data-label="volume"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 SurdAI</span><a id="details" target="_blank" rel="noopener"><span data-t="details"></span> <i data-icon="arrow"></i></a></footer>
+  <dialog id="library" aria-labelledby="libtitle">
+    <div class="line"><h2 id="libtitle"></h2><button class="square" id="close" data-label="close"><i data-icon="x"></i></button></div>
+    <div id="categories"></div><div id="items"></div>
+  </dialog>
+</body>
+</html>

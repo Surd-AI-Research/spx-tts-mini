@@ -1,0 +1,3 @@
+[submodule "spx_tts_frontend"]
+	path = spx_tts_frontend
+	url = ../spx-tts-frontend-lite.git
